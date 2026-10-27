@@ -94,8 +94,7 @@ through as-is.
 ## Install
 
 ```sh
-brew tap vivgrid/tap && brew trust vivgrid/tap  # Homebrew 6+ asks you to trust third-party taps; once is enough
-brew install sjq
+brew install vivgrid/tap/sjq
 ```
 
 Or build from source:
